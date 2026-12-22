@@ -1,0 +1,127 @@
+{
+  "model": "models/hand_gate.pt",
+  "split": "test",
+  "hands_dir": {
+    "images": 480,
+    "with_any_detection_at_0.001": 480,
+    "max_conf": 0.9475269913673401,
+    "median_max_conf": 0.8823214471340179,
+    "min_max_conf": 0.4180023670196533
+  },
+  "coco_dir": {
+    "images": 74,
+    "with_any_detection_at_0.001": 2,
+    "max_conf": 0.0017247258219867945,
+    "median_max_conf": 0.0,
+    "min_max_conf": 0.0
+  },
+  "thresholds": {
+    "0.10": {
+      "hands_frame_recall": 1.0,
+      "hands_pass": 480,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.15": {
+      "hands_frame_recall": 1.0,
+      "hands_pass": 480,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.20": {
+      "hands_frame_recall": 1.0,
+      "hands_pass": 480,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.25": {
+      "hands_frame_recall": 1.0,
+      "hands_pass": 480,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.30": {
+      "hands_frame_recall": 1.0,
+      "hands_pass": 480,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.35": {
+      "hands_frame_recall": 1.0,
+      "hands_pass": 480,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.40": {
+      "hands_frame_recall": 1.0,
+      "hands_pass": 480,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.45": {
+      "hands_frame_recall": 0.9979166666666667,
+      "hands_pass": 479,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.50": {
+      "hands_frame_recall": 0.9979166666666667,
+      "hands_pass": 479,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.60": {
+      "hands_frame_recall": 0.9958333333333333,
+      "hands_pass": 478,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    },
+    "0.70": {
+      "hands_frame_recall": 0.9916666666666667,
+      "hands_pass": 476,
+      "coco_fp_images": 0,
+      "coco_fp_rate": 0.0
+    }
+  },
+  "hands_below_0.45": [
+    [
+      "Subject5__090_color.png",
+      0.4180023670196533
+    ]
+  ],
+  "coco_above_0.45": [],
+  "selected_runtime_conf": 0.4,
+  "training": {
+    "base_model": "models/hand_yolov8n.pt",
+    "planned_epochs": 40,
+    "epochs_completed": 10,
+    "best_epoch": 10,
+    "run_dir": "results/hand_gate_train",
+    "stop_reason": "Training run hit the 30-minute command timeout during epoch 11; epoch 10 already met gate criteria."
+  },
+  "val_epoch10": {
+    "precision": 0.99973,
+    "recall": 1.0,
+    "mAP50": 0.995,
+    "mAP50_95": 0.82511
+  },
+  "test_box_metrics": {
+    "conf_0.40": {
+      "precision": 1.0,
+      "recall": 0.9678,
+      "mAP50": 0.965,
+      "mAP50_95": 0.7549
+    },
+    "conf_0.45": {
+      "precision": 1.0,
+      "recall": 0.9632,
+      "mAP50": 0.965,
+      "mAP50_95": 0.7539
+    }
+  },
+  "runtime_smoke_test": {
+    "summary_path": "results/smoke_gate/summary.json",
+    "passed": 6,
+    "total": 6
+  }
+}
